@@ -22,10 +22,6 @@ RegisterNumber:  212224060227
 */
 ```
 ```
-Program to implement the the Logistic Regression Model to Predict the Placement Status of Student.
-Developed by: Rajalakshmi V
-RegisterNumber: 212225040327
-
 
 import pandas as pd
 df=pd.read_csv("Placement_Data.csv")
